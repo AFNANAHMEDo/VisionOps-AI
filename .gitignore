@@ -1,0 +1,22 @@
+# Virtual Environment
+.venv/
+
+# Environment
+.env
+
+# Videos
+uploads/
+
+# YOLO Weights
+*.pt
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Chroma
+chroma_db/
+vectordb/chroma_data/
+
+# Generated files
+timelines/
